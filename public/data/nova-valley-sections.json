@@ -1,0 +1,894 @@
+{
+  "project": "Nova Valley Resort",
+  "location": "Village Mianpur Changar, SAS Nagar (Mohali)",
+  "drawing": "Master Concept Plan, LS-102, scale 1:1000, Feb 2026",
+  "model_file": "Nova_Valley_Resort_3D.glb",
+  "coordinates": "Metres in the GLB model space. Y is up, -Z is north, +X is east. The origin (0,0,0) is the middle of the site, on the ground. Each position is the ground point for a hotspot; add a few metres to y so the marker floats above it.",
+  "zones": {
+    "Resort": {
+      "area_sqft": 749907.62,
+      "area_acre": 17.215,
+      "label": "Resort cum banquet"
+    },
+    "Sports complex": {
+      "area_sqft": 852410.5,
+      "area_acre": 19.568
+    },
+    "Other activities": {
+      "area_sqft": 520414.52,
+      "area_acre": 11.947
+    }
+  },
+  "sections": [
+    {
+      "id": "s01",
+      "legend_no": 1,
+      "name": "Main entrance gate",
+      "zone": "Entrance",
+      "category": "Access",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": 398.5, "y": 0, "z": -135.3 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Main entrance gate (1)",
+      "description": "Main gateway on the east boundary, opening onto the road to Kurali. Gate arch with two pillars."
+    },
+    {
+      "id": "s02",
+      "legend_no": 2,
+      "name": "Gate",
+      "zone": "Entrance",
+      "category": "Access",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": 448.9, "y": 0, "z": -27.1 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Secondary gate at the south-east corner of the site."
+    },
+    {
+      "id": "s03",
+      "legend_no": 3,
+      "name": "Security post",
+      "zone": "Entrance",
+      "category": "Access",
+      "area_sqft": 225,
+      "area_sqm": 21,
+      "positions": [
+        { "x": 408.4, "y": 0, "z": -141.4 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Security post (3)",
+      "description": "Guard post beside the main entrance gate."
+    },
+    {
+      "id": "s04",
+      "legend_no": 4,
+      "name": "Road",
+      "zone": "Site-wide",
+      "category": "Circulation",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": 223.9, "y": 0, "z": -132.8 },
+        { "x": 51.7, "y": 0, "z": -115.6 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Internal road network: perimeter road around the resort, roads between the sports courts and the stadium, and the access roads to all parking areas."
+    },
+    {
+      "id": "s05",
+      "legend_no": 5,
+      "name": "Club house (x2)",
+      "zone": "Resort",
+      "category": "Building",
+      "area_sqft": 20000,
+      "area_sqm": 1858,
+      "positions": [
+        { "x": 346.9, "y": 0, "z": -217.3 },
+        { "x": 414.4, "y": 0, "z": -44.9 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Club house (5)",
+      "description": "Two club houses, one in the north-east corner and one in the south-east corner of the resort, each roughly 100 ft x 100 ft."
+    },
+    {
+      "id": "s06",
+      "legend_no": 6,
+      "name": "Reception area",
+      "zone": "Resort",
+      "category": "Building",
+      "area_sqft": 960,
+      "area_sqm": 89,
+      "positions": [
+        { "x": 371.3, "y": 0, "z": -126.7 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Reception (6)",
+      "description": "Reception counter on the entrance side of the restaurant block, facing the main gate."
+    },
+    {
+      "id": "s07",
+      "legend_no": 7,
+      "name": "Restaurant",
+      "zone": "Resort",
+      "category": "Building",
+      "area_sqft": 13765,
+      "area_sqm": 1279,
+      "positions": [
+        { "x": 360.2, "y": 0, "z": -120.9 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Restaurant (7)",
+      "description": "Main restaurant with solar panels on the roof, a forecourt water feature, and views over the resort gardens."
+    },
+    {
+      "id": "s08",
+      "legend_no": 8,
+      "name": "Mini lawn (x2)",
+      "zone": "Resort",
+      "category": "Landscape",
+      "area_sqft": 50264,
+      "area_sqm": 4670,
+      "positions": [
+        { "x": 341.1, "y": 0, "z": -162.4 },
+        { "x": 375.4, "y": 0, "z": -77.7 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Two large open lawns on either side of the restaurant, suited to events and gatherings."
+    },
+    {
+      "id": "s09",
+      "legend_no": 9,
+      "name": "Cottages",
+      "zone": "Resort",
+      "category": "Accommodation",
+      "area_sqft": 90788,
+      "area_sqm": 8434,
+      "positions": [
+        { "x": 270.6, "y": 0, "z": -87.3 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Cottage (9)",
+      "description": "54 cottages in four long rows and two short west-side rows around the central garden. Each cottage has its own plunge pool and a pitched roof."
+    },
+    {
+      "id": "s10",
+      "legend_no": 10,
+      "name": "Swimming pool",
+      "zone": "Resort",
+      "category": "Water",
+      "area_sqft": 2040,
+      "area_sqm": 190,
+      "positions": [
+        { "x": 311.9, "y": 0, "z": -101.0 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Swimming pool (10)",
+      "description": "Resort pool in the central garden with a sun deck on both sides."
+    },
+    {
+      "id": "s11",
+      "legend_no": 11,
+      "name": "Open bar",
+      "zone": "Resort",
+      "category": "Leisure",
+      "area_sqft": 1257,
+      "area_sqm": 117,
+      "positions": [
+        { "x": 276.0, "y": 0, "z": -86.8 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Round open-air bar in the central garden, next to the pool."
+    },
+    {
+      "id": "s12",
+      "legend_no": 12,
+      "name": "Spa",
+      "zone": "Resort",
+      "category": "Wellness",
+      "area_sqft": 1527,
+      "area_sqm": 142,
+      "positions": [
+        { "x": 253.4, "y": 0, "z": -77.5 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Round spa pavilion in the central garden."
+    },
+    {
+      "id": "s13",
+      "legend_no": 13,
+      "name": "Middle garden area",
+      "zone": "Resort",
+      "category": "Landscape",
+      "area_sqft": 11775,
+      "area_sqm": 1094,
+      "positions": [
+        { "x": 267.8, "y": 0, "z": -81.2 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "The main central garden spine, with winding paths connecting the pool, open bar and spa."
+    },
+    {
+      "id": "s14",
+      "legend_no": 14,
+      "name": "Garden area 1",
+      "zone": "Resort",
+      "category": "Landscape",
+      "area_sqft": 6112,
+      "area_sqm": 568,
+      "positions": [
+        { "x": 312.1, "y": 0, "z": -120.0 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Landscaped garden pocket in the north-east of the resort courtyard."
+    },
+    {
+      "id": "s15",
+      "legend_no": 15,
+      "name": "Garden area 2",
+      "zone": "Resort",
+      "category": "Landscape",
+      "area_sqft": 9557,
+      "area_sqm": 888,
+      "positions": [
+        { "x": 264.9, "y": 0, "z": -101.4 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Landscaped garden on the north side of the central spine."
+    },
+    {
+      "id": "s16",
+      "legend_no": 16,
+      "name": "Garden area 3",
+      "zone": "Resort",
+      "category": "Landscape",
+      "area_sqft": 1975,
+      "area_sqm": 183,
+      "positions": [
+        { "x": 220.5, "y": 0, "z": -76.5 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Small garden at the west end of the central spine."
+    },
+    {
+      "id": "s17",
+      "legend_no": 17,
+      "name": "Garden area 4",
+      "zone": "Resort",
+      "category": "Landscape",
+      "area_sqft": 6112,
+      "area_sqm": 568,
+      "positions": [
+        { "x": 316.2, "y": 0, "z": -91.9 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Landscaped garden pocket in the south-east of the resort courtyard."
+    },
+    {
+      "id": "s18",
+      "legend_no": 18,
+      "name": "Garden area 5",
+      "zone": "Resort",
+      "category": "Landscape",
+      "area_sqft": 9557,
+      "area_sqm": 888,
+      "positions": [
+        { "x": 283.0, "y": 0, "z": -69.6 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Landscaped garden on the south side of the central spine."
+    },
+    {
+      "id": "s19",
+      "legend_no": 19,
+      "name": "Garden area 6",
+      "zone": "Resort",
+      "category": "Landscape",
+      "area_sqft": 1975,
+      "area_sqm": 183,
+      "positions": [
+        { "x": 226.9, "y": 0, "z": -52.8 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Small garden at the south-west of the resort courtyard."
+    },
+    {
+      "id": "s20",
+      "legend_no": 20,
+      "name": "Banquet hall",
+      "zone": "Resort",
+      "category": "Building",
+      "area_sqft": 44750,
+      "area_sqm": 4157,
+      "positions": [],
+      "located_on_plan": false,
+      "glb_node_name": null,
+      "description": "Listed in the plan legend, but its number is not marked on the drawing, so it has no fixed position here."
+    },
+    {
+      "id": "s21",
+      "legend_no": 21,
+      "name": "Parking area",
+      "zone": "Resort",
+      "category": "Parking",
+      "area_sqft": 106315,
+      "area_sqm": 9877,
+      "positions": [
+        { "x": 285.4, "y": 0, "z": 7.4 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Main car park along the southern boundary, serving the resort, club house and restaurant."
+    },
+    {
+      "id": "s22",
+      "legend_no": 22,
+      "name": "Cycle track",
+      "zone": "Site-wide",
+      "category": "Circulation",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": -301.0, "y": 0, "z": 77.2 },
+        { "x": 41.8, "y": 0, "z": -104.5 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Cycle track (22)",
+      "description": "Cycle track: a 5 m wide oval loop around the roller skating rink, plus cycle lanes along the internal road edges."
+    },
+    {
+      "id": "s23",
+      "legend_no": 23,
+      "name": "Grass pocket",
+      "zone": "Site-wide",
+      "category": "Landscape",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": -127.9, "y": 0, "z": -86.2 },
+        { "x": -299.5, "y": 0, "z": 72.6 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Green verges and grass strips along roads and between zones."
+    },
+    {
+      "id": "s24",
+      "legend_no": 24,
+      "name": "Football court",
+      "zone": "Sports complex",
+      "category": "Sports",
+      "area_sqft": 34632,
+      "area_sqm": 3217,
+      "positions": [
+        { "x": 104.2, "y": 0, "z": 70.0 },
+        { "x": 134.9, "y": 0, "z": 56.8 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Football court (24)",
+      "description": "Two fenced 5-a-side football pitches (about 38 m x 28 m each) east of the stadium."
+    },
+    {
+      "id": "s25",
+      "legend_no": 25,
+      "name": "Pickleball court",
+      "zone": "Sports complex",
+      "category": "Sports",
+      "area_sqft": 6688,
+      "area_sqm": 621,
+      "positions": [
+        { "x": 77.5, "y": 0, "z": 103.9 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Pickleball court (25)",
+      "description": "Two fenced pickleball courts south-east of the stadium."
+    },
+    {
+      "id": "s26",
+      "legend_no": 26,
+      "name": "Tennis court",
+      "zone": "Sports complex",
+      "category": "Sports",
+      "area_sqft": 19012,
+      "area_sqm": 1766,
+      "positions": [
+        { "x": 113.2, "y": 0, "z": 24.6 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Tennis court (26)",
+      "description": "Four fenced tennis courts (about 24 m x 11 m each) east of the stadium, between the pool and the football pitches."
+    },
+    {
+      "id": "s27",
+      "legend_no": 27,
+      "name": "Semi-olympic swimming pool",
+      "zone": "Sports complex",
+      "category": "Water",
+      "area_sqft": 12568,
+      "area_sqm": 1168,
+      "positions": [
+        { "x": 117.1, "y": 0, "z": -17.2 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Semi-olympic pool (27)",
+      "description": "Semi-olympic pool east of the stadium, with changing rooms and a filtration plant beside it."
+    },
+    {
+      "id": "s28",
+      "legend_no": 28,
+      "name": "She changing",
+      "zone": "Sports complex",
+      "category": "Building",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": 87.7, "y": 0, "z": 4.4 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Changing / filtration (28-29)",
+      "description": "Women's changing room next to the semi-olympic pool."
+    },
+    {
+      "id": "s29",
+      "legend_no": 29,
+      "name": "He changing",
+      "zone": "Sports complex",
+      "category": "Building",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": 83.6, "y": 0, "z": -6.0 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Changing / filtration (28-29)",
+      "description": "Men's changing room next to the semi-olympic pool."
+    },
+    {
+      "id": "s30",
+      "legend_no": 30,
+      "name": "Basketball court",
+      "zone": "Sports complex",
+      "category": "Sports",
+      "area_sqft": 22907,
+      "area_sqm": 2128,
+      "positions": [
+        { "x": 76.4, "y": 0, "z": -40.0 },
+        { "x": 97.5, "y": 0, "z": -48.3 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Basketball court (30)",
+      "description": "Two full-size basketball courts (about 27 m x 15 m each), north-east of the stadium."
+    },
+    {
+      "id": "s31",
+      "legend_no": 31,
+      "name": "She toilet",
+      "zone": "Site-wide",
+      "category": "Amenity",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": 61.5, "y": 0, "z": -39.5 },
+        { "x": -256.9, "y": 0, "z": -7.3 },
+        { "x": -285.4, "y": 0, "z": 135.4 },
+        { "x": -36.9, "y": 0, "z": 153.8 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "She/He toilets (31-32)",
+      "description": "Women's toilets. Toilet blocks are near the courts, the water park, the theatre and south of the stadium."
+    },
+    {
+      "id": "s32",
+      "legend_no": 32,
+      "name": "He toilet",
+      "zone": "Site-wide",
+      "category": "Amenity",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": 56.9, "y": 0, "z": -37.9 },
+        { "x": -262.1, "y": 0, "z": -4.4 },
+        { "x": -293.2, "y": 0, "z": 128.8 },
+        { "x": -43.0, "y": 0, "z": 156.2 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "She/He toilets (31-32)",
+      "description": "Men's toilets, paired with each women's toilet block."
+    },
+    {
+      "id": "s33",
+      "legend_no": 33,
+      "name": "Tuck shop",
+      "zone": "Sports complex",
+      "category": "Amenity",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": 81.2, "y": 0, "z": -71.3 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Tuck shops (33)",
+      "description": "A row of three tuck shops beside the roller skating rink."
+    },
+    {
+      "id": "s34",
+      "legend_no": 34,
+      "name": "Roller skating rink",
+      "zone": "Sports complex",
+      "category": "Sports",
+      "area_sqft": 34846,
+      "area_sqm": 3237,
+      "positions": [
+        { "x": 64.0, "y": 0, "z": -91.0 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Roller skating rink (34)",
+      "description": "Oval roller skating rink (about 48 m x 22 m) with boards around it, inside the cycle track loop, in the north of the sports complex."
+    },
+    {
+      "id": "s35",
+      "legend_no": 35,
+      "name": "Paddle court",
+      "zone": "Sports complex",
+      "category": "Sports",
+      "area_sqft": 25739,
+      "area_sqm": 2391,
+      "positions": [
+        { "x": -1.2, "y": 0, "z": -78.7 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Paddle court (35)",
+      "description": "Four padel courts (about 20 m x 10 m each), with glass and mesh walls, north-west of the stadium."
+    },
+    {
+      "id": "s36",
+      "legend_no": 36,
+      "name": "Badminton court (x3)",
+      "zone": "Sports complex",
+      "category": "Sports",
+      "area_sqft": 4968,
+      "area_sqm": 462,
+      "positions": [],
+      "located_on_plan": false,
+      "glb_node_name": null,
+      "description": "Listed in the plan legend, but its number is not marked on the drawing, so it has no fixed position here."
+    },
+    {
+      "id": "s37",
+      "legend_no": 37,
+      "name": "Fountain inward crown (x3)",
+      "zone": "Sports complex",
+      "category": "Water",
+      "area_sqft": 942,
+      "area_sqm": 88,
+      "positions": [
+        { "x": 38.9, "y": 0, "z": -45.8 },
+        { "x": 86.1, "y": 0, "z": 51.2 },
+        { "x": -116.1, "y": 0, "z": -42.3 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Fountain (37)",
+      "description": "Three fountains where the main paths meet the stadium ring."
+    },
+    {
+      "id": "s38",
+      "legend_no": 38,
+      "name": "Stadium",
+      "zone": "Sports complex",
+      "category": "Sports",
+      "area_sqft": 273397,
+      "area_sqm": 25399,
+      "positions": [
+        { "x": -12.3, "y": 0, "z": 40.2 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Cricket stadium gallery (38)",
+      "description": "Circular cricket stadium about 180 m across, with a central pitch, a gallery ring, and a paved promenade around it."
+    },
+    {
+      "id": "s39",
+      "legend_no": 39,
+      "name": "Cafeteria",
+      "zone": "Sports complex",
+      "category": "Food",
+      "area_sqft": 2000,
+      "area_sqm": 186,
+      "positions": [
+        { "x": 36.7, "y": 0, "z": 129.2 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Cafeteria (39)",
+      "description": "Cafeteria south of the stadium, on the promenade."
+    },
+    {
+      "id": "s40",
+      "legend_no": 40,
+      "name": "Parking area",
+      "zone": "Site-wide",
+      "category": "Parking",
+      "area_sqft": 62464,
+      "area_sqm": 5803,
+      "positions": [
+        { "x": -123.9, "y": 0, "z": 180.4 },
+        { "x": 167.8, "y": 0, "z": -42.8 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Paved parking (40)",
+      "description": "Parking south-west of the stadium, plus the large paved block (about 110 m x 38 m, interlocking pavers with kerbs) between the sports complex and the resort."
+    },
+    {
+      "id": "s41",
+      "legend_no": 41,
+      "name": "He residential",
+      "zone": "Other activities",
+      "category": "Accommodation",
+      "area_sqft": 6750,
+      "area_sqm": 627,
+      "positions": [
+        { "x": -132.6, "y": 0, "z": 93.2 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "He residential (41)",
+      "description": "Men's residential block south-west of the stadium."
+    },
+    {
+      "id": "s42",
+      "legend_no": 42,
+      "name": "She residential",
+      "zone": "Other activities",
+      "category": "Accommodation",
+      "area_sqft": 6750,
+      "area_sqm": 627,
+      "positions": [
+        { "x": -155.2, "y": 0, "z": 127.8 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "She residential (42)",
+      "description": "Women's residential block south-west of the stadium."
+    },
+    {
+      "id": "s43",
+      "legend_no": 43,
+      "name": "Dining",
+      "zone": "Other activities",
+      "category": "Food",
+      "area_sqft": 2025,
+      "area_sqm": 188,
+      "positions": [
+        { "x": -153.3, "y": 0, "z": 103.8 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Dining (43)",
+      "description": "Dining block between the two residential blocks."
+    },
+    {
+      "id": "s44",
+      "legend_no": 44,
+      "name": "Children play area",
+      "zone": "Water park",
+      "category": "Leisure",
+      "area_sqft": 9871,
+      "area_sqm": 917,
+      "positions": [
+        { "x": -93.5, "y": 0, "z": -68.9 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Triangular children's play area beside the water park, next to the public road."
+    },
+    {
+      "id": "s45",
+      "legend_no": 45,
+      "name": "Water cum amusement park",
+      "zone": "Water park",
+      "category": "Water",
+      "area_sqft": 74099,
+      "area_sqm": 6884,
+      "positions": [
+        { "x": -163.6, "y": 0, "z": -41.8 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Water park main building (45)",
+      "description": "Water park with a free-form lagoon, a circular wave or leisure pool, slides and kiosks, and a long pitched-roof building along the road."
+    },
+    {
+      "id": "s46",
+      "legend_no": 46,
+      "name": "Parking area",
+      "zone": "Water park",
+      "category": "Parking",
+      "area_sqft": 19145,
+      "area_sqm": 1779,
+      "positions": [
+        { "x": -136.5, "y": 0, "z": -9.8 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Parking strip along the water park building."
+    },
+    {
+      "id": "s47",
+      "legend_no": 47,
+      "name": "Adventure track",
+      "zone": "Other activities",
+      "category": "Leisure",
+      "area_sqft": 45000,
+      "area_sqm": 4181,
+      "positions": [
+        { "x": -209.1, "y": 0, "z": 16.0 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Adventure track (47)",
+      "description": "Winding go-kart / adventure track south of the water park: a 6.9 m wide asphalt loop with red and white kerbs and tyre barriers, inside a fenced area of about 92 m x 46 m."
+    },
+    {
+      "id": "s48",
+      "legend_no": 48,
+      "name": "Open air theatre",
+      "zone": "Other activities",
+      "category": "Leisure",
+      "area_sqft": 80308,
+      "area_sqm": 7461,
+      "positions": [
+        { "x": -266.9, "y": 0, "z": 72.6 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Open air theatre (48)",
+      "description": "Fan-shaped open air theatre with tiered seating facing a circular stage."
+    },
+    {
+      "id": "s49",
+      "legend_no": 49,
+      "name": "Parking area",
+      "zone": "Other activities",
+      "category": "Parking",
+      "area_sqft": 49800,
+      "area_sqm": 4627,
+      "positions": [
+        { "x": -225.1, "y": 0, "z": 111.9 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Parking next to the open air theatre."
+    },
+    {
+      "id": "s50",
+      "legend_no": 50,
+      "name": "Staff quarters",
+      "zone": "Services",
+      "category": "Building",
+      "area_sqft": 10000,
+      "area_sqm": 929,
+      "positions": [
+        { "x": -367.5, "y": 0, "z": 82.5 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Staff quarters (50)",
+      "description": "Staff quarters block in the western wing of the site."
+    },
+    {
+      "id": "s51",
+      "legend_no": 51,
+      "name": "Staff parking",
+      "zone": "Services",
+      "category": "Parking",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": -329.6, "y": 0, "z": 68.9 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Staff car park beside the staff quarters."
+    },
+    {
+      "id": "s52",
+      "legend_no": 52,
+      "name": "Underground water tank",
+      "zone": "Services",
+      "category": "Utility",
+      "area_sqft": 3191,
+      "area_sqm": 296,
+      "positions": [
+        { "x": -380.3, "y": 0, "z": 28.0 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Underground water tank (52)",
+      "description": "Underground water tank in the services area at the west tip."
+    },
+    {
+      "id": "s53",
+      "legend_no": 53,
+      "name": "Sewerage treatment plant",
+      "zone": "Services",
+      "category": "Utility",
+      "area_sqft": 865,
+      "area_sqm": 80,
+      "positions": [
+        { "x": -413.3, "y": 0, "z": 24.6 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Sewerage treatment plant (53)",
+      "description": "Sewerage treatment plant (STP) in the services area."
+    },
+    {
+      "id": "s54",
+      "legend_no": 54,
+      "name": "Rain water harvesting tank",
+      "zone": "Services",
+      "category": "Utility",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": -429.3, "y": 0, "z": 27.1 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Rainwater harvesting tank in the services area."
+    },
+    {
+      "id": "s55",
+      "legend_no": 55,
+      "name": "Peripheral plantation",
+      "zone": "Site-wide",
+      "category": "Landscape",
+      "area_sqft": null,
+      "area_sqm": null,
+      "positions": [
+        { "x": 116.2, "y": 0, "z": -141.9 },
+        { "x": 33.0, "y": 0, "z": -124.7 },
+        { "x": -265.6, "y": 0, "z": -36.2 },
+        { "x": 357.1, "y": 0, "z": 18.3 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Trees",
+      "description": "Tree belt along the site boundary."
+    },
+    {
+      "id": "s56",
+      "legend_no": 56,
+      "name": "Golf putting range",
+      "zone": "Other activities",
+      "category": "Sports",
+      "area_sqft": 24040,
+      "area_sqm": 2233,
+      "positions": [
+        { "x": -51.7, "y": 0, "z": -72.6 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": "Golf putting range (56)",
+      "description": "Three putting greens along the public road, north-west of the stadium."
+    },
+    {
+      "id": "s57",
+      "legend_no": 57,
+      "name": "Grass mound",
+      "zone": "Resort",
+      "category": "Landscape",
+      "area_sqft": 14622,
+      "area_sqm": 1358,
+      "positions": [
+        { "x": 185.7, "y": 0, "z": -153.8 }
+      ],
+      "located_on_plan": true,
+      "glb_node_name": null,
+      "description": "Contoured grass mound on the north boundary, west of the resort."
+    }
+  ]
+}

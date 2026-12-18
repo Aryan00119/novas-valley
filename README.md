@@ -1,36 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# New Chandigarh Park — Interactive 3D Map & Partnership Website
+
+This Next.js project includes:
+- **`/`**: Full-bleed interactive 3D park map hero built with Three.js (`components/ParkMap3D.js`, `components/HeroSection.js`) featuring WASD/mouse game controls, Liquid Glass UI, and clickable attraction pins.
+- **`/site`**: The full **New Chandigarh Park** partnership and investment website (reached by clicking **View Site →** on `/`).
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser (or [http://localhost:3000/site](http://localhost:3000/site) for the partnership site directly).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Where to Customise Content & Media
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Images & Video (`data/ncmpMedia.js`)**:
+  - `SECTION_IMAGES` and `ZONE_IMAGES` hold all Unsplash image URLs keyed by section and zone ID (`1–21`).
+  - `VIDEO_CONFIG` defines the video path (`/videos/NCMP_Co-Partner_Ad_-_Quirky_Version.mp4`) and poster image. Place your `.mp4` file in `public/videos/NCMP_Co-Partner_Ad_-_Quirky_Version.mp4`.
+- **Zones, Stats, Roadmap & Contact Details (`data/ncmpData.js`)**:
+  - Edit `CONTACT_INFO`, `ZONES_DATA`, `PARTNER_MODELS`, `FLAGSHIP_BUDGET`, `ROADMAP_PHASES`, and `GETTING_STARTED_STEPS`.
+- **Enquiry Form Endpoint (`components/ncmp/NcmpContactAndFooter.js`)**:
+  - Update the `submitPartnerEnquiry(payload)` function to POST form submissions to your backend API, CRM, or email service.
